@@ -43,7 +43,7 @@ Portfolio : https://amalshajimichael.vercel.app
 
 | Rank | Repository | Last Contribution | Language |
 |:---:|:---|:---:|:---:|
-| 🥇 | [S5_ML_lab](https://github.com/amalshajimichaelk/S5_ML_lab) | Nov 30, 2026 | 🪐 Jupyter Notebook |
+| 🥇 | [S5_ML_lab](https://github.com/amalshajimichaelk/S5_ML_lab) | Dec 01, 2026 | 🪐 Jupyter Notebook |
 | 🥈 | [amalshajimichaelk](https://github.com/amalshajimichaelk/amalshajimichaelk) | Nov 04, 2026 | 🐍 Python |
 | 🥉 | [Portfolio](https://github.com/amalshajimichaelk/Portfolio) | Nov 03, 2026 | 🔷 TypeScript |
 | 4️⃣ | [Subscription_Management_System_OODO](https://github.com/amalshajimichaelk/Subscription_Management_System_OODO) | Nov 03, 2026 | 🔷 TypeScript |
