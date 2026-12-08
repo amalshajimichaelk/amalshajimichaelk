@@ -43,11 +43,11 @@ Portfolio : https://amalshajimichael.vercel.app
 
 | Rank | Repository | Last Contribution | Language |
 |:---:|:---|:---:|:---:|
-| 🥇 | [S5_ML_lab](https://github.com/amalshajimichaelk/S5_ML_lab) | Dec 01, 2026 | 🪐 Jupyter Notebook |
-| 🥈 | [amalshajimichaelk](https://github.com/amalshajimichaelk/amalshajimichaelk) | Nov 04, 2026 | 🐍 Python |
-| 🥉 | [Portfolio](https://github.com/amalshajimichaelk/Portfolio) | Nov 03, 2026 | 🔷 TypeScript |
-| 4️⃣ | [Subscription_Management_System_OODO](https://github.com/amalshajimichaelk/Subscription_Management_System_OODO) | Nov 03, 2026 | 🔷 TypeScript |
-| 5️⃣ | [Quantum_Shield](https://github.com/amalshajimichaelk/Quantum_Shield) | Nov 03, 2026 | 🐍 Python |
+| 🥇 | [S5_CN](https://github.com/amalshajimichaelk/S5_CN) | Dec 08, 2026 | ☕ Java |
+| 🥈 | [S5_ML_lab](https://github.com/amalshajimichaelk/S5_ML_lab) | Dec 01, 2026 | 🪐 Jupyter Notebook |
+| 🥉 | [amalshajimichaelk](https://github.com/amalshajimichaelk/amalshajimichaelk) | Nov 04, 2026 | 🐍 Python |
+| 4️⃣ | [Portfolio](https://github.com/amalshajimichaelk/Portfolio) | Nov 03, 2026 | 🔷 TypeScript |
+| 5️⃣ | [Subscription_Management_System_OODO](https://github.com/amalshajimichaelk/Subscription_Management_System_OODO) | Nov 03, 2026 | 🔷 TypeScript |
 
 </div>
 <!-- LATEST_REPO_END -->
